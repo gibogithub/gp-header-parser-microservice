@@ -1,95 +1,86 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+// /app/page.js
+import Link from 'next/link'
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="https://nextjs.org/icons/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol>
-          <li>
-            Get started by editing <code>app/page.js</code>.
-          </li>
-          <li>Save and see your changes instantly.</li>
-        </ol>
-
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+    <main style={{ 
+      padding: '50px', 
+      maxWidth: '800px', 
+      margin: '0 auto',
+      fontFamily: 'system-ui, sans-serif' 
+    }}>
+      <h1 style={{ color: '#1a1a2e', marginBottom: '20px' }}>
+        GP - Header Parser Microservice
+      </h1>
+      
+      <div style={{ 
+        backgroundColor: '#f8f9fa', 
+        padding: '25px', 
+        textAlign: 'center',
+        borderRadius: '8px',
+        border: '1px solid #dee2e6',
+        marginBottom: '30px'
+      }}>
+        <h2 style={{ color: '#0a0a23', marginBottom: '15px' }}>
+          Example Usage:
+        </h2>
+        <code style={{ 
+          display: 'block', 
+          backgroundColor: '#2d3748', 
+          color: 'white', 
+          padding: '15px',
+          borderRadius: '5px',
+          marginBottom: '10px',
+          overflowX: 'auto'
+        }}>
+          <a 
+            href="/api/whoami" 
+            style={{ color: '#63b3ed', textDecoration: 'none' }}
           >
-            <Image
-              className={styles.logo}
-              src="https://nextjs.org/icons/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
+            [base url]/api/whoami
           </a>
-          <a
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={styles.secondary}
-          >
-            Read our docs
-          </a>
-        </div>
-      </main>
-      <footer className={styles.footer}>
-        <a
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
+        </code>
+        
+        <h2 style={{ color: '#0a0a23', marginTop: '25px', marginBottom: '15px' }}>
+          Example Output:
+        </h2>
+        <pre style={{ 
+          backgroundColor: '#2d3748', 
+          color: 'white', 
+          padding: '15px',
+          borderRadius: '5px',
+          overflowX: 'auto',
+          fontSize: '14px'
+        }}>
+{`{
+  "ipaddress": "159.20.14.100",
+  "language": "en-US,en;q=0.5",
+  "software": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:50.0) Gecko/20100101 Firefox/50.0"
+}`}
+        </pre>
+      </div>
+      
+      <div style={{ 
+        backgroundColor: '#fff3cd', 
+        border: '1px solid #ffeaa7',
+        padding: '15px',
+        borderRadius: '5px',
+        marginTop: '30px'
+      }}>
+        <p style={{ color: '#856404', margin: 0 }}>
+          <strong>Note:</strong> This is a FreeCodeCamp API Project
+        </p>
+      </div>
+      
+      <footer style={{ 
+        marginTop: '50px', 
+        textAlign: 'center', 
+        color: '#6c757d',
+        fontSize: '14px'
+      }}>
+        <p>Click the link above or test the API directly at: <code>/api/whoami</code></p>
+        <p>By: Guilbert Paz</p> 
       </footer>
-    </div>
-  );
+    </main>
+  )
 }

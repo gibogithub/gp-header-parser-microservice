@@ -1,20 +1,23 @@
 {
-  "name": "gp-hp",
-  "version": "0.1.0",
+  "name": "gp-header-parser-microservice",
+  "version": "1.0.0",
+  "description": "FreeCodeCamp API Project - Request Header Parser Microservice by Guilbert Paz",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
-    "lint": "next lint"
+    "start": "next start"
   },
   "dependencies": {
-    "next": "14.2.35",
+    "next": "14.0.3",
     "react": "^18",
     "react-dom": "^18"
   },
   "devDependencies": {
-    "eslint": "^8",
-    "eslint-config-next": "^16.1.1"
+    "eslint": "^9.0.0",
+    "eslint-config-next": "14.0.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
   }
 }
